@@ -1,5 +1,41 @@
 @import "tailwindcss";
 
+@font-face { font-family: "Inter:Regular"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter:Medium"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter:Semi Bold"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter:Bold"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Math:Regular"; src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols2:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols:Medium"; src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans:Medium"; src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Noto Sans:Regular"; src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+
+@theme {
+  --color-school-bg: #f6f8f7;
+  --color-school-ink: #172933;
+  --color-school-muted: #61757d;
+  --color-school-teal: #0a7d6b;
+  --color-school-mint: #e3f5ed;
+  --color-school-line: #e3ebe5;
+  --color-school-soft: #edf5f0;
+  --color-school-circle: #f2f7f5;
+  --color-school-amber: #a16b1a;
+  --color-school-cream: #fcf5e0;
+  --color-school-red: #b84540;
+  --color-school-rose: #fcebe8;
+  --font-school: "Inter:Regular", "Noto Sans:Regular", system-ui, sans-serif;
+  --font-medium-school: "Inter:Medium", "Noto Sans:Medium", system-ui, sans-serif;
+  --font-semi-school: "Inter:Semi Bold", "Noto Sans:Medium", system-ui, sans-serif;
+  --font-bold-school: "Inter:Bold", system-ui, sans-serif;
+}
+
+@layer base {
+  :where(button, a, input, select, summary):focus-visible { outline: 2px solid #0a7d6b; outline-offset: 2px; }
+  :where(button, summary, select):not(:disabled) { cursor: pointer; }
+  :where(button):disabled { cursor: not-allowed; opacity: .65; }
+}
+
 .figma-custom-code-fragment {
   display: contents;
 }
